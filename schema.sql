@@ -11,6 +11,8 @@ CREATE TABLE IF NOT EXISTS positions (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     title TEXT UNIQUE NOT NULL,
     level INTEGER NOT NULL -- Nineleaps-like hierarchy level
+    
+    
 );
 
 CREATE TABLE IF NOT EXISTS employees (
